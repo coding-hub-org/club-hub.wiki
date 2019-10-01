@@ -15,7 +15,7 @@ What you should do:
   + Add files to stash, commit changes, push commits
   + After you finish, share it with the managers (Will and Hung)
 - For every project task:
-  + Fork or rebase the upstream repository of the project to your own repository
+  + Fork or pull the newest version of the repository of the project to your own repository
   + Create a new branch
   + Make your changes
   + Add, commit, push those changes
